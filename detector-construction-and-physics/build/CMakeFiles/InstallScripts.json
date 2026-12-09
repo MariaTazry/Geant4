@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/maria_tazry/Geant4/detector-construction-and-physics/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
