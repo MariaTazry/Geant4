@@ -1,0 +1,3 @@
+/home/maria_tazry/Geant4/sensitive-detectors/build/CMakeFiles/sim.dir
+/home/maria_tazry/Geant4/sensitive-detectors/build/CMakeFiles/edit_cache.dir
+/home/maria_tazry/Geant4/sensitive-detectors/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/maria_tazry/Geant4/sensitive-detectors/build",
+  "command": "/home/maria_tazry/miniforge3/envs/geant4/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_RAYTRACER_QT -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTOOLS_USE_HDF5 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/Geant4 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtCore -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6 -isystem /home/maria_tazry/miniforge3/envs/geant4/lib/qt6/mkspecs/linux-g++ -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtGui -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtWidgets -isystem /home/maria_tazry/miniforge3/envs/geant4/include/freetype2 -fPIC -o CMakeFiles/sim.dir/sim.cc.o -c /home/maria_tazry/Geant4/sensitive-detectors/sim.cc",
+  "file": "/home/maria_tazry/Geant4/sensitive-detectors/sim.cc",
+  "output": "CMakeFiles/sim.dir/sim.cc.o"
+},
+{
+  "directory": "/home/maria_tazry/Geant4/sensitive-detectors/build",
+  "command": "/home/maria_tazry/miniforge3/envs/geant4/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_RAYTRACER_QT -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTOOLS_USE_HDF5 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/Geant4 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtCore -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6 -isystem /home/maria_tazry/miniforge3/envs/geant4/lib/qt6/mkspecs/linux-g++ -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtGui -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtWidgets -isystem /home/maria_tazry/miniforge3/envs/geant4/include/freetype2 -fPIC -o CMakeFiles/sim.dir/construction.cc.o -c /home/maria_tazry/Geant4/sensitive-detectors/construction.cc",
+  "file": "/home/maria_tazry/Geant4/sensitive-detectors/construction.cc",
+  "output": "CMakeFiles/sim.dir/construction.cc.o"
+},
+{
+  "directory": "/home/maria_tazry/Geant4/sensitive-detectors/build",
+  "command": "/home/maria_tazry/miniforge3/envs/geant4/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_RAYTRACER_QT -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTOOLS_USE_HDF5 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/Geant4 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtCore -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6 -isystem /home/maria_tazry/miniforge3/envs/geant4/lib/qt6/mkspecs/linux-g++ -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtGui -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtWidgets -isystem /home/maria_tazry/miniforge3/envs/geant4/include/freetype2 -fPIC -o CMakeFiles/sim.dir/physics.cc.o -c /home/maria_tazry/Geant4/sensitive-detectors/physics.cc",
+  "file": "/home/maria_tazry/Geant4/sensitive-detectors/physics.cc",
+  "output": "CMakeFiles/sim.dir/physics.cc.o"
+},
+{
+  "directory": "/home/maria_tazry/Geant4/sensitive-detectors/build",
+  "command": "/home/maria_tazry/miniforge3/envs/geant4/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_RAYTRACER_QT -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTOOLS_USE_HDF5 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/Geant4 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtCore -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6 -isystem /home/maria_tazry/miniforge3/envs/geant4/lib/qt6/mkspecs/linux-g++ -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtGui -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtWidgets -isystem /home/maria_tazry/miniforge3/envs/geant4/include/freetype2 -fPIC -o CMakeFiles/sim.dir/action.cc.o -c /home/maria_tazry/Geant4/sensitive-detectors/action.cc",
+  "file": "/home/maria_tazry/Geant4/sensitive-detectors/action.cc",
+  "output": "CMakeFiles/sim.dir/action.cc.o"
+},
+{
+  "directory": "/home/maria_tazry/Geant4/sensitive-detectors/build",
+  "command": "/home/maria_tazry/miniforge3/envs/geant4/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_RAYTRACER_QT -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTOOLS_USE_HDF5 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/Geant4 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtCore -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6 -isystem /home/maria_tazry/miniforge3/envs/geant4/lib/qt6/mkspecs/linux-g++ -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtGui -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtWidgets -isystem /home/maria_tazry/miniforge3/envs/geant4/include/freetype2 -fPIC -o CMakeFiles/sim.dir/generator.cc.o -c /home/maria_tazry/Geant4/sensitive-detectors/generator.cc",
+  "file": "/home/maria_tazry/Geant4/sensitive-detectors/generator.cc",
+  "output": "CMakeFiles/sim.dir/generator.cc.o"
+},
+{
+  "directory": "/home/maria_tazry/Geant4/sensitive-detectors/build",
+  "command": "/home/maria_tazry/miniforge3/envs/geant4/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_RAYTRACER_QT -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTOOLS_USE_HDF5 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/Geant4 -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtCore -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6 -isystem /home/maria_tazry/miniforge3/envs/geant4/lib/qt6/mkspecs/linux-g++ -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtGui -isystem /home/maria_tazry/miniforge3/envs/geant4/include/qt6/QtWidgets -isystem /home/maria_tazry/miniforge3/envs/geant4/include/freetype2 -fPIC -o CMakeFiles/sim.dir/detector.cc.o -c /home/maria_tazry/Geant4/sensitive-detectors/detector.cc",
+  "file": "/home/maria_tazry/Geant4/sensitive-detectors/detector.cc",
+  "output": "CMakeFiles/sim.dir/detector.cc.o"
+}
+]

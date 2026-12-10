@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/maria_tazry/Geant4/sensitive-detectors/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
