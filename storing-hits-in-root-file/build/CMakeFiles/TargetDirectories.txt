@@ -1,0 +1,3 @@
+/home/maria_tazry/Geant4/storing-hits-in-root-file/build/CMakeFiles/sim.dir
+/home/maria_tazry/Geant4/storing-hits-in-root-file/build/CMakeFiles/edit_cache.dir
+/home/maria_tazry/Geant4/storing-hits-in-root-file/build/CMakeFiles/rebuild_cache.dir

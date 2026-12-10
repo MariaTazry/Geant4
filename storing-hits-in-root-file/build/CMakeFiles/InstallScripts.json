@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/maria_tazry/Geant4/storing-hits-in-root-file/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
