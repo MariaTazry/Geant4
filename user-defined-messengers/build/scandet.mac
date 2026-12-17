@@ -1,0 +1,4 @@
+/detector/nCols {cols}
+/run/reinitializeGeometry true
+/run/initialize
+/run/beamOn 100
